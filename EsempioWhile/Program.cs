@@ -10,7 +10,7 @@
             int tentativi = 0;
             bool vittoria = false;
 
-            Console.Write("Inserisci un numero da 1 a 100: ");
+            Console.Write("Inserisci un numero da 1 a 25: ");
             numeroUtente = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("");
 
@@ -19,7 +19,7 @@
             while (tentativi < 5 && vittoria == false)
             {
 
-                numeroCasuale = rnd.Next(1, 101); // Generazione del numero casuale tra 1 e 100
+                numeroCasuale = rnd.Next(1, 26); // Generazione del numero casuale tra 1 e 100
                 tentativi = tentativi + 1;
 
                 Console.WriteLine("Tentativo " + tentativi + ": numero generato = " + numeroCasuale);
